@@ -38,7 +38,7 @@ Can you see this sidebar? It shows your code but tiny. Now you might ask me, how
     ContentView()
 }", then what appears the be a struct declaring the structure of the JSON, and again 2 similair blocks of code, that's the error codes. For some reason I made seperate error codes for Rory and Gary APIs, something I fixed in the 1.1-remake. Okay we know the structure, what does it solve? Well as I said, we can see Gary and Rory API calls are almost identical, so I could just copy the code for Gary API and change the URL. But wait in the 2nd screenshot we can see the struct have 2 values for JSON, and the sidebar appears to be showing only one. Now we can blame my laziness. Instead of figuring out how to convert between Rory's ID parameter and Gary's Number, I've decided to only use one parameter they shared, so the url, and decided to figure out it later. Only missing thing from code was the download button, but that was as easy as copying the Randomize button, check for the button styles that were on Kitties 1.1 screenshots on Apple Docs, and looking for download icon in the SF Symbols app, yes the button did originally just randomize, I have that engaved in my memory very well. 
 
-![Original Kitties 1.1 screenshot](/screenshots/Kitties.png)
+![Original Kitties 1.1 screenshot](/screenshots/archive/kitties/Kitties.png)
 
 Only thing left were the translations, I had them lying around Discord just like the code screenshots, so it wasn't a problem.
 

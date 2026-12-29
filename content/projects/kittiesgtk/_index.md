@@ -29,8 +29,12 @@ It is an app that lets you view, copy and save random images of cats! These pict
 
 ## Linux
 
-<a href=\"https://flathub.org//apps/io.github.Micro856.KittiesGtk"> <img width='240' alt='Get it on Flathub' class=\"no-lightense\" src=\"https://flathub.org/api/badge?svg&locale=en">
+<a href="https://flathub.org//apps/io.github.Micro856.KittiesGtk">
+    <img width='240' alt='Get it on Flathub' class="no-lightense" src="https://flathub.org/api/badge?svg&locale=en">
+</a>
 
 ## macOS
 
-<a href=\"https://github.com/Micro856/KittiesGtk/releases/"> <img alt='Get it on GitHub' class=\"no-lightense\" src=\"https://img.shields.io/badge/get%20it%20on-github-brightgreen?style=for-the-badge">
+<a href="https://github.com/Micro856/KittiesGtk/releases/">
+    <img alt='Get it on GitHub' class="no-lightense" src="https://img.shields.io/badge/get%20it%20on-github-brightgreen?style=for-the-badge">
+</a>
