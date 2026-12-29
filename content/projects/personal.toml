@@ -1,16 +1,9 @@
 layout = "tile"
 
 [[item]]
-title = "Kitties"
-subtitle = "A trial to make a MacOS application"
-link = "/projects/kitties"
-image = "/img/Kitties.svg"
-rotate = true
-
-[[item]]
 title = "KittiesGtk"
 subtitle = "View random images of felines"
-link = "https://github.com/Micro856/KittiesGtk"
+link = "/projects/kittiesgtk"
 image = "/img/KittiesGtk.svg"
 rotate = true
 

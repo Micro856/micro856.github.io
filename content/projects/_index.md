@@ -26,3 +26,9 @@ title = "Projects"
 
 # Pending Merge Requests
 {{ <collection file="MRs.toml" section /> }}
+
+# Archived
+
+These personal projects were archived.
+
+{{ <collection file="archive.toml" section /> }}

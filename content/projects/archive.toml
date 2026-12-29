@@ -1,0 +1,8 @@
+layout = "tile"
+
+[[item]]
+title = "KittiesSwiftUI (once known as Kitties)"
+subtitle = "A trial to make a macOS application"
+link = "/projects/archive/kitties"
+image = "/img/Kitties.svg"
+rotate = true

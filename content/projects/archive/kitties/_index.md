@@ -1,5 +1,5 @@
 +++
-title = "Kitties - Microwave"
+title = "Kitties - Microwave's Archive"
 description = "Display random image of a Kitty"
 template = "prose.html"
 insert_anchor_links = "none"
@@ -7,8 +7,8 @@ insert_anchor_links = "none"
 [extra]
 lang = 'en'
 
-title = "Kitties"
-subtitle = "Display random image of a Kitty"
+title = "KittiesSwiftUI (once known as Kitties)"
+subtitle = "Display random image of a Kitty. Replaced by [KittiesGtk](/projects/kittiesgtk)"
 +++
 
 # About Kitties
@@ -31,10 +31,10 @@ An early version of Kitties is bundled as an extra with [Google Balls MacOS Port
 
 # Screenshots
 Kitties 2.0:
-![Kities main UI](/screenshots/Kitties.png)
-![Kities 2.0 early UI](/screenshots/Kitties-2.0-Early.png)
+![Kities main UI](/screenshots/archive/kitties/Kitties.png)
+![Kities 2.0 early UI](/screenshots/archive/kitties/Kitties-2.0-Early.png)
 Early 2.0 UI, still has the download button, also Croatian translation.
 
 Kitties 1.1 (the never released version):
-![Kities main UI](/screenshots/Kitties-old.png)
-![Kities tab view](/screenshots/Kitties-tabs.png)
+![Kities main UI](/screenshots/archive/kitties/Kitties-old.png)
+![Kities tab view](/screenshots/archive/kitties/Kitties-tabs.png)
